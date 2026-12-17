@@ -1,0 +1,12 @@
+# OS / editor junk
+Thumbs.db
+Desktop.ini
+.vs/
+.idea/
+*.log
+
+# Private data — never publish (regenerate locally: node tools/extract-catalog.mjs)
+catalog.json
+additions.json
+local-sp.html
+BetterLibrary.user.js
