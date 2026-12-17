@@ -1,5 +1,7 @@
 # BetterLibrary — 上海海洋大学图书馆增强油猴脚本
 
+![Preview](Preview.webp)
+
 单文件 Tampermonkey / Violentmonkey 用户脚本，改造 `library.shou.edu.cn`：
 
 - **首页**：整页重构为高效仪表盘（顶栏导航 + 四路检索代理 + 数据库目录 + 新闻公告 + 快捷服务），清除 AI 机器人、背景音乐、悬浮锚点、死链"怀念旧版"。右下角"返回原版"可临时恢复原页面。
